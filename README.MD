@@ -16,7 +16,7 @@ A Claude Skill for FL Studio music production.
 Clone this repository into your Claude Code skills directory:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/fl-studio-producer.git
+git clone https://github.com/kayra121gh/fl-studio-producer-claude-skill/
 ```
 
 Place the repository in:
